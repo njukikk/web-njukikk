@@ -30,7 +30,7 @@ publication_types:
  - "2"
 
 # Publication name and optional abbreviated publication name.
-publication: ''
+publication: "*Data Science and Data Mining*, 26"
 publication_short: ''
 
 abstract: Customer churn prediction has become one of the crucial steps for customer retention. Telecommunication companies rely on loyal customers to make their profit. It is often very easy for customers to switch from one service provider to the other. To prevent or reduce the rate of customer attrition, there needs to be a model that can identify customers who are at risk of churning in the future in advance. Previous literature has shown that predictive models are effective in predicting customer churn. In this work, four tentative machine-learning models are built using data obtained from Kaggle on telecommunication customer attrition (data link). SAS Studio and SAS Enterprise Miner software are used in all our model-building processes. After appropriate model comparison tests, the neural network model emerged as the best among the decision tree, logistic regression, and gradient boosting models. The final model is then scored using the validation data set yielding an accuracy rate of 81.09%.
@@ -50,6 +50,9 @@ featured: false
 # - name: Custom Link
 #   url: http://example.org
 
+links:
+- name: Article page
+  url: https://stars.library.ucf.edu/data-science-mining/26
 url_pdf: https://stars.library.ucf.edu/cgi/viewcontent.cgi?article=1027&context=data-science-mining
 url_code: ''
 url_dataset: ''
