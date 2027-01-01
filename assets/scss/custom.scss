@@ -47,10 +47,10 @@ a:focus-visible, .btn:focus-visible, .kn-handle:focus-visible { outline: 3px sol
   .btn { padding: .55rem 1.15rem; border-radius: 4px; font-size: 1rem; font-weight: 600; } }
 .kn-social { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: 0; padding: 0; list-style: none; li { margin: 0; } i { margin-right: .3rem; } }
 
-// Mount Kenya behind the opening, fading into the page
+// Blood cells behind the opening, fading into the page
 #about { padding-top: 5rem; }
 #about .home-section-bg { height: 860px; max-height: 100%; background-position: 50% 30% !important;
-  &::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13, 21, 38, .05) 0%, rgba(13, 21, 38, .22) 55%, $bg 100%), linear-gradient(90deg, rgba(13, 21, 38, .68) 0%, rgba(13, 21, 38, .28) 50%, rgba(13, 21, 38, .48) 100%); } }
+  &::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13, 21, 38, .05) 0%, rgba(13, 21, 38, .22) 55%, $bg 100%), linear-gradient(90deg, rgba(13, 21, 38, .80) 0%, rgba(13, 21, 38, .62) 42%, rgba(13, 21, 38, .34) 54%, rgba(13, 21, 38, .58) 100%); } }
 .home-section .kn-credit { margin: 3.5rem 0 0; max-width: none; color: $soft; font-size: .95rem; text-align: right; }
 #about .kn-bio { margin-top: 1rem; }
 #about .kn-simplex figcaption p { color: $ink; }

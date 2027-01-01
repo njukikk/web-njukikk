@@ -7,11 +7,11 @@ weight: 10
 title: ''
 author: admin
 
-# Mount Kenya, 5 January 1930. Walter Mittelholzer, ETH-Bibliothek Zurich (public domain)
-# https://doi.org/10.3932/ethz-a-000254175
+# Human blood cells, scanning electron microscope, 1982. Bruce Wetzel and Harry Schaefer,
+# National Cancer Institute (public domain). https://visualsonline.cancer.gov/details.cfm?imageid=2129
 design:
   background:
-    image: mount-kenya.jpg
+    image: blood-cells.jpg
     image_parallax: false
     image_size: cover
     image_position: center
