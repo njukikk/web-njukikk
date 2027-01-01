@@ -33,8 +33,10 @@
   <div class="article-style">{{ $person_page.Content }}</div>
   {{ with $person.interests }}
   <div class="kn-interests">
-    <h2>{{ i18n "interests" }}</h2>
+    <h2>Research Interests</h2>
     <ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+    {{ with $person.personal_interests }}<h2>Personal Interests</h2>
+    <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
   </div>
   {{ end }}
 </div>

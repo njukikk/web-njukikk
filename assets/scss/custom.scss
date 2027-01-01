@@ -113,7 +113,9 @@ body { overflow-x: clip; }
 .pub-list-item { padding: 0 0 1.5rem; margin-bottom: 1.5rem; border-bottom: 1px solid $rule; font-size: 1.1rem; line-height: 1.5; i.pub-icon { display: none; } }
 
 .pub-list-item .li-cite-author, .pub-list-item .li-cite-author span { letter-spacing: 0; color: $ink !important; }
-.kn-wide .kn-row { grid-template-columns: 8.5rem minmax(0, 1fr); }
+.kn-wide .kn-row { grid-template-columns: 8.5rem minmax(0, 1fr) auto; }
+.kn-row img.kn-logo-wide { width: 150px; height: auto; border-radius: 4px; }
+.kn-interests ul + h2 { margin-top: 2rem; }
 
 // Individual publication pages
 .article-container h1, .universal-wrapper h1 { font-weight: 700; }
@@ -138,6 +140,7 @@ body { overflow-x: clip; }
   .kn-id { gap: 1rem; img { width: 104px; } }
   .home-section .kn-lead { font-size: 1.2rem; }
   .experience { .card-body { padding-left: 5.25rem; } img { width: 68px; height: 68px; } }
-  .kn-wide .kn-row { grid-template-columns: 1fr; }
+  .kn-wide .kn-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .kn-row img.kn-logo-wide { width: 110px; }
   .kn-row { grid-template-columns: minmax(0, 1fr) auto; .kn-when { grid-column: 1 / -1; font-size: 1.05rem; } img { width: 68px; height: 68px; } }
 }
