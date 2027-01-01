@@ -43,17 +43,6 @@ personal_interests:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "/#contact" for contact widget.
 social:
-- icon: envelope
-  icon_pack: fas
-  label: Email
-  link: '/contact/'
-# - icon: twitter
-#   icon_pack: fab
-#   link: 
-- icon: google-scholar #graduation-cap  # Alternatively, use `google-scholar` icon from `ai` icon pack
-  icon_pack: ai #fas
-  label: Google Scholar
-  link: https://scholar.google.com/citations?user=QNfekFwAAAAJ&hl=en
 - icon: github
   icon_pack: fab
   label: GitHub
@@ -62,6 +51,10 @@ social:
   icon_pack: fab
   label: LinkedIn
   link: https://www.linkedin.com/in/kelvin-njuki-ph-d-138a14119
+- icon: google-scholar
+  icon_pack: ai
+  label: Google Scholar
+  link: https://scholar.google.com/citations?user=QNfekFwAAAAJ&hl=en
 
 # Link to a PDF of your resume/CV.
 # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.toml`, 
