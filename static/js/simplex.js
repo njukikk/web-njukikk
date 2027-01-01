@@ -22,19 +22,19 @@
     dots.forEach(function (d) {
       var q = 0;
       for (var i = 0; i < 3; i++) q += Math.pow(d.z[i] - z[i], 2);
-      d.el.setAttribute('r', (1.9 + 5.6 * Math.exp(-q / (2 * H * H))).toFixed(2));
+      d.el.setAttribute('r', (3.6 + 4.6 * Math.exp(-q / (2 * H * H))).toFixed(2));
     });
     var x = 0, y = 0;
     V.forEach(function (v, i) { x += v[0] * mix[i]; y += v[1] * mix[i]; });
     handle.style.left = (x / 4) + '%';
-    handle.style.top = (y / 400 * svg.getBoundingClientRect().width) + 'px';
+    handle.style.top = ((y + 14) / 400 * svg.getBoundingClientRect().width) + 'px';
     var a = Math.round(mix[0] * 100), b = Math.round(mix[1] * 100), pct = [a, b, 100 - a - b];
-    bars.forEach(function (s, i) { s.style.flexGrow = mix[i]; s.textContent = pct[i] + '%'; });
+    bars.forEach(function (s, i) { s.style.flexGrow = mix[i]; s.textContent = 'ABC'[i] + ' ' + pct[i] + '%'; });
     handle.setAttribute('aria-valuenow', pct[0]);
-    handle.setAttribute('aria-valuetext', 'Part one ' + pct[0] + '%, part two ' + pct[1] + '%, part three ' + pct[2] + '%');
+    handle.setAttribute('aria-valuetext', 'Part A ' + pct[0] + '%, part B ' + pct[1] + '%, part C ' + pct[2] + '%');
   }
   function fromEvent(e) {
-    var r = svg.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * 400, y = (e.clientY - r.top) / r.width * 400;
+    var r = svg.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * 400, y = (e.clientY - r.top) / r.width * 400 - 14;
     var a = (336 - y) / 312, c = (x - 20 - 180 * a) / 360;
     mix = clamp([a, 1 - a - c, c]);
     draw();

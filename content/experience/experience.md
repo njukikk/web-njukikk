@@ -25,7 +25,7 @@ experience:
   - title: Lecturer, Department of Statistics
     company: California Polytechnic State University
     company_url: 'https://statistics.calpoly.edu/'
-    company_logo: icon-university
+    company_logo: logo-calpoly
     location: San Luis Obispo, CA
     date_start: '2026-09-01'
     date_end: ''
