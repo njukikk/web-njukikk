@@ -10,13 +10,13 @@ design:
   columns: '2'
 ---
 
-### Statistical methodology
+### Statistical Methodology
 
 - **Kelvin K. Njuki**, [Pratyaydipta Rudra](https://pratyayr.github.io/). *Omnibus KDC Framework for Compositional Association.*
 - **Kelvin K. Njuki**, [Pratyaydipta Rudra](https://pratyayr.github.io/). *Post-hoc KDC Decomposition for Component Attribution.*
 - **Kelvin K. Njuki**, [Pratyaydipta Rudra](https://pratyayr.github.io/). *Kernel Testing and Component Attribution for Zero-Inflated Compositional Data.*
 
-### Biomedical and veterinary collaborations
+### Biomedical and Veterinary Collaborations
 
 - Frida Z. Miranda, Thomas O. Momanyi, Kathryn L. Smith, Eliana Joels, J. Cameron Barton, Anna Platt, Veera V. Manukonda, Karen Vanhoorelbeke, Joshua Muia, **Kelvin K. Njuki**. *Regulation of VWF cleavage is mediated by coupling ADAMTS13 disintegrin-like and cysteine-rich domain binding sites.*
 - Olamilekan T. George, Frida Miranda, Constance Kwas, Thomas Momanyi, Kayla Gregory, Tina Agostini, **Kelvin K. Njuki**, Jeremy Mattson, Erin Mwizerwa, Nathan Putz, Chooi Ying Sim, Lorraine Ware, Lisa Smithson, Matthew Stier, Julie Bastarache, Joshua Muia. *The Von Willebrand factor/ADAMTS13 axis is persistently impaired in sepsis.*

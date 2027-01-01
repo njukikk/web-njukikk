@@ -1,5 +1,5 @@
 ---
-title: Research
+title: Publications
 cms_exclude: true
 
 weight: 185  # ← Add this line

@@ -62,7 +62,7 @@ url_video: ''
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder. 
 image:
-  caption: 'VIP plots'
+  caption: ''
   focal_point: Smart
   placement: 1
   preview_only: false

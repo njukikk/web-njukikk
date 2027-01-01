@@ -16,7 +16,7 @@
     {{ with $person.tagline }}<p class="kn-lead">{{ . | markdownify }}</p>{{ end }}
     <div class="kn-cta">
       <a class="btn btn-primary" href="{{ "uploads/cv.pdf" | relURL }}" target="_blank" rel="noopener">View CV</a>
-      <a class="btn btn-outline-primary" href="{{ "publications/" | relURL }}">See publications</a>
+      <a class="btn btn-outline-primary" href="{{ "publications/" | relURL }}">See Publications</a>
     </div>
     <ul class="kn-social">
       {{ range $person.social }}
