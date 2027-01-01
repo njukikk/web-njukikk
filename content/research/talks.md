@@ -19,5 +19,6 @@ design:
 
 ### Co-Authored Conference Abstracts
 
-- Olamilekan George, Frida Miranda, Constance Kwas, Kayla Gregory, **Kelvin K. Njuki**, et al. *The Von Willebrand factor/ADAMTS13 axis is persistently impaired in sepsis.* Abstract PB1109, [Research and Practice in Thrombosis and Haemostasis](https://www.rpthjournal.org/issue/S2475-0379%2826%29X2007-6), September 2026
+- Catherine Muendo, Victoria Kithinji, Marylyne Margai, **Kelvin K. Njuki**. *Real-world experience with Hemlibra in haemophilia A at Kenyatta National Hospital, Kenya.* ISTH 2026 Congress, Abstract PB2154, [Research and Practice in Thrombosis and Haemostasis](https://doi.org/10.1016/j.rpth.2026.104894), September 2026
+- Olamilekan George, Frida Miranda, Constance Kwas, Kayla Gregory, **Kelvin K. Njuki**, et al. *The Von Willebrand factor/ADAMTS13 axis is persistently impaired in sepsis.* ISTH 2026 Congress, Abstract PB1109, [Research and Practice in Thrombosis and Haemostasis](https://doi.org/10.1016/j.rpth.2026.103971), September 2026
 - Joshua Muia, Frida Z. Miranda, Thomas Momanyi, **Kelvin K. Njuki**, Lisa Smithson, Erin Mwizerwa, Nancy Wickersham, Julie A. Bastarache. *ADAMTS13 activity as a novel biomarker in sepsis.* Abstract PB0309, [ISTH 2024 Congress](https://isth2024.eventscribe.net/SearchByBucket.asp?pfp=Track&bm=Modulators+of+Coagulation+and+von+Willebrand+Factor), June 2024
