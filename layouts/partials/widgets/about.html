@@ -4,6 +4,7 @@
 {{ $person_page := site.GetPage (printf "/authors/%s" $author) }}
 {{ $person := $person_page.Params }}
 {{ $is_home := $page.Params.widget }}
+{{ if $is_home }}<div class="kn-stage">{{ partial "stats-backdrop.html" . }}{{ end }}
 <div class="kn-open{{ if not $is_home }} kn-open-single{{ end }}">
   <div class="kn-who">
     <div class="kn-id">
@@ -28,7 +29,8 @@
   </div>
   {{ if $is_home }}{{ partial "simplex.html" . }}{{ end }}
 </div>
-{{ if $is_home }}<p class="kn-credit">Background: human blood cells. Photo by Bruce Wetzel and Harry Schaefer, <a href="https://visualsonline.cancer.gov/details.cfm?imageid=2129" target="_blank" rel="noopener">National Cancer Institute</a></p>{{ end }}
+{{ if $is_home }}</div>{{ end }}
+{{ if $is_home }}{{ partial "stats-strip.html" . }}{{ end }}
 <div class="kn-bio">
   <div class="article-style">{{ $person_page.Content }}</div>
   {{ with $person.interests }}

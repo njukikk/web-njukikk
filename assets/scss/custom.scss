@@ -48,10 +48,15 @@ a:focus-visible, .btn:focus-visible, .kn-handle:focus-visible { outline: 3px sol
 .kn-social { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: 0; padding: 0; list-style: none; li { margin: 0; } i { margin-right: .3rem; } }
 
 // Blood cells behind the opening, fading into the page
-#about { padding-top: 5rem; }
-#about .home-section-bg { height: 860px; max-height: 100%; background-position: 50% 30% !important;
-  &::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13, 21, 38, .05) 0%, rgba(13, 21, 38, .22) 55%, $bg 100%), linear-gradient(90deg, rgba(13, 21, 38, .80) 0%, rgba(13, 21, 38, .62) 42%, rgba(13, 21, 38, .34) 54%, rgba(13, 21, 38, .58) 100%); } }
-.home-section .kn-credit { margin: 3.5rem 0 0; max-width: none; color: $soft; font-size: .95rem; text-align: right; }
+#about { padding-top: 3rem; }
+#about .home-section-bg { height: 940px; max-height: 100%; background-position: 50% 30% !important;
+  &::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13, 21, 38, .38) 0%, rgba(13, 21, 38, .55) 60%, $bg 100%), linear-gradient(90deg, rgba(13, 21, 38, .80) 0%, rgba(13, 21, 38, .62) 42%, rgba(13, 21, 38, .34) 54%, rgba(13, 21, 38, .58) 100%); } }
+.page-body { overflow-x: clip; }
+.kn-stage { position: relative; padding-bottom: 215px; > .kn-open { position: relative; } }
+.kn-curves { position: absolute; left: calc(50% - 50vw); bottom: 0; width: 100vw; height: 190px; }
+.kn-strip { margin: 0 0 3rem;
+  svg { display: block; width: 100vw; height: 120px; margin-left: calc(50% - 50vw); }
+  figcaption { max-width: 78ch; margin-top: 1.25rem; color: $ink; font-size: 1.05rem; line-height: 1.5; text-align: left; } strong { color: #fff; } span { display: block; margin-top: .4rem; color: $soft; font-size: .95rem; } }
 #about .kn-bio { margin-top: 1rem; }
 #about .kn-simplex figcaption p { color: $ink; }
 #about .kn-role { color: $ink; }
@@ -114,7 +119,9 @@ a:focus-visible, .btn:focus-visible, .kn-handle:focus-visible { outline: 3px sol
 
 @media (max-width: 991px) {
   #about .home-section-bg { height: 1150px; }
-  .home-section .kn-credit { text-align: left; }
+  .kn-stage { padding-bottom: 170px; }
+  .kn-curves { height: 140px; }
+  .kn-strip svg { height: 84px; }
   .kn-open, .kn-bio { grid-template-columns: 1fr; gap: 2.5rem; }
   .kn-simplex { max-width: 460px; }
   .section-heading { align-items: flex-start !important; }
