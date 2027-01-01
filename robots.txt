@@ -1,0 +1,3 @@
+User-agent: *
+
+Sitemap: https://njukikk.github.io/web-njukikk/sitemap.xml
