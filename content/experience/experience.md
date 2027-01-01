@@ -30,7 +30,7 @@ experience:
     date_start: '2026-09-01'
     date_end: ''
     description: |2-
-      * Teach undergraduate statistics, including Business Statistics II
+      * Teach undergraduate statistics, including Business Statistics
       * Use real datasets and JMP to connect statistical methods with applied problems
 
   - title: Doctoral Researcher
@@ -79,9 +79,9 @@ experience:
       * Led statistical computing labs using StatCrunch, R and SAS
 
   - title: Data Specialist
-    company: ICT Authority
-    company_url: 'https://www.icta.go.ke/'
-    company_logo: icon-data
+    company: Presidential Digital Talent Programme (PDTP), ICT Authority
+    company_url: 'https://digitalent.go.ke/'
+    company_logo: logo-pdtp
     location: Nairobi, Kenya
     date_start: '2018-05-01'
     date_end: '2019-07-01'
@@ -91,7 +91,7 @@ experience:
   - title: Assistant County Statistician
     company: Embu County Government
     company_url: 'https://embu.go.ke/'
-    company_logo: icon-county
+    company_logo: logo-embu
     location: Embu, Kenya
     date_start: '2017-11-01'
     date_end: '2018-04-01'
@@ -102,7 +102,7 @@ experience:
   - title: Research Analyst
     company: Kenya Agricultural & Livestock Research Organization
     company_url: 'https://website.kalro.org/'
-    company_logo: icon-agri
+    company_logo: logo-kalro
     location: Embu, Kenya
     date_start: '2016-05-01'
     date_end: '2016-08-01'

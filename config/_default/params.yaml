@@ -15,7 +15,7 @@ font_size: L
 site_type: Person
 local_business_type: ''
 org_name: ''
-description: 'Lecturer in Statistics at California Polytechnic State University'
+description: 'Lecturer in Statistics at Cal Poly. I develop statistical methods for association testing in compositional data.'
 twitter: ''
 
 # Contact (edit or remove options as required)
@@ -38,7 +38,12 @@ office_hours:
   - 'Monday and Wednesday, 3:00 - 4:00 PM'
   - 'Tuesday and Thursday, 1:40 - 2:40 PM'
 appointment_url: ''
+directions: 'Office 21-129, Cal Poly, San Luis Obispo'
 contact_links:
+  - icon: university
+    icon_pack: fas
+    name: Cal Poly Profile
+    link: 'https://statistics.calpoly.edu/kelvin-njuki'
 #  - icon: twitter
 #    icon_pack: fab
 #    name: DM Me

@@ -16,10 +16,10 @@ design:
 
 ### Methods
 
-<div class="kn-chips"><span>Kernel methods</span><span>Compositional data</span><span>Experimental design</span><span>Statistical learning</span><span>Linear models</span><span>Multivariate analysis</span><span>Nonparametric methods</span><span>Simulation</span><span>Regression</span><span>Inference</span></div>
+<div class="kn-chips"><span>Kernel Methods</span><span>Compositional Data</span><span>Experimental Design</span><span>Statistical Learning</span><span>Linear Models</span><span>Multivariate Analysis</span><span>Nonparametric Methods</span><span>Simulation</span><span>Regression</span><span>Inference</span></div>
 
 ### Memberships
 
-- American Statistical Association (ASA)
-- Mathematical Association of America (MAA)
-- Kenya Scholars & Studies Association (KESSA)
+- [American Statistical Association (ASA)](https://www.amstat.org/)
+- [Mathematical Association of America (MAA)](https://maa.org/)
+- [Kenya Scholars & Studies Association (KESSA)](https://kessa.org/)

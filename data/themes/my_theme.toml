@@ -1,29 +1,15 @@
 # Theme metadata
 name = "my_theme"
-light = false
+light = true
 
-# Dark navy, with links in gold. The three "parts" colours are in assets/scss/custom.scss.
-primary = "#ffc857"
-
-menu_primary = "#0d1526"
-menu_text = "#e8edf5"
-menu_text_active = "#ffc857"
-menu_title = "#ffffff"
-
-background = "#0d1526"
-home_section_odd = "#0d1526"
-home_section_even = "#0d1526"
-
-link = "#ffc857"
-link_hover = "#ffffff"
-
-[dark]
-  background = "#0d1526"
-  home_section_odd = "#0d1526"
-  home_section_even = "#0d1526"
-  menu_primary = "#0d1526"
-  menu_text = "#e8edf5"
-  menu_text_active = "#ffc857"
-  menu_title = "#ffffff"
-  link = "#ffc857"
-  link_hover = "#ffffff"
+# White pages with blue links. The dark band at the top of the homepage is in assets/scss/custom.scss.
+primary = "#0b57c2"
+menu_primary = "#ffffff"
+menu_text = "#1b2636"
+menu_text_active = "#0b57c2"
+menu_title = "#0d1526"
+background = "#ffffff"
+home_section_odd = "#ffffff"
+home_section_even = "#ffffff"
+link = "#0b57c2"
+link_hover = "#0d1526"

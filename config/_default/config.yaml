@@ -3,9 +3,9 @@
 # Hugo Documentation: https://gohugo.io/getting-started/configuration/#all-configuration-settings
 # This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
 
-title: Kelvin Njuki # Website name
+title: Kelvin K. Njuki, Ph.D. # Website name
 baseurl: 'https://njukikk.netlify.app/' # Website URL
-copyright: '© {year} Kelvin Njuki' # Footer text, e.g. '© {year} Me'
+copyright: '© {year} Kelvin K. Njuki' # Footer text, e.g. '© {year} Me'
 
 ############################
 ## LANGUAGE

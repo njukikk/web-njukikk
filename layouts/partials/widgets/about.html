@@ -4,12 +4,13 @@
 {{ $person_page := site.GetPage (printf "/authors/%s" $author) }}
 {{ $person := $person_page.Params }}
 {{ $is_home := $page.Params.widget }}
-<div class="kn-open{{ if not $is_home }} kn-open-single{{ end }}">
+<div class="kn-open kn-band{{ if not $is_home }} kn-open-single{{ end }}">
+  <div class="kn-board" style="background-image:url({{ "media/statistics-board.jpg" | relURL }})"></div>
   <div class="kn-who">
     <div class="kn-id">
       <img src="{{ "media/kelvin-njuki.jpg" | relURL }}" width="480" height="600" alt="Portrait of {{ $person_page.Title }}">
       <div>
-        <h1>{{ $person_page.Title }}</h1>
+        <h1>{{ $person.display_name | default $person_page.Title }}</h1>
         <p class="kn-role">{{ $person.role }}{{ range $person.organizations }}<br><a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ end }}</p>
       </div>
     </div>

@@ -1,6 +1,7 @@
 ---
 # Display name
-title: Kelvin Njuki
+title: Kelvin K. Njuki
+display_name: Kelvin K. Njuki, Ph.D.
 
 # Is this the primary user of the site?
 superuser: true
@@ -9,7 +10,7 @@ superuser: true
 role: Lecturer in Statistics
 
 # Opening sentence on the homepage
-tagline: 'I study data made of parts: microbes in a sample, cell types in blood, metabolites in tissue.'
+tagline: 'I develop statistical methods for association testing in compositional data: measurements that describe parts of a whole, such as microbes in a sample, cell types in blood, or metabolites in tissue.'
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -35,6 +36,10 @@ interests:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "/#contact" for contact widget.
 social:
+- icon: university
+  icon_pack: fas
+  label: Cal Poly Profile
+  link: https://statistics.calpoly.edu/kelvin-njuki
 - icon: envelope
   icon_pack: fas
   label: Email
@@ -74,9 +79,9 @@ user_groups:
 - Teachers
 ---
 
-I am a Lecturer in the [Department of Statistics](https://statistics.calpoly.edu/) at [California Polytechnic State University](https://www.calpoly.edu/) in San Luis Obispo. I earned my Ph.D. in Statistics from [Oklahoma State University](https://cas.okstate.edu/statistics/) in 2026, advised by [Dr. Pratyaydipta Rudra](https://pratyayr.github.io/). My dissertation, *Kernel Methods for Compositional Data*, developed kernel-based tests of association for compositional data, including data with zeros, and post-hoc procedures for identifying which components drive an association. I have applied these methods to metabolomic, microbiome, mass cytometry, single-cell and environmental data.
+I am a [Lecturer](https://statistics.calpoly.edu/kelvin-njuki) in the [Department of Statistics](https://statistics.calpoly.edu/) at [California Polytechnic State University](https://www.calpoly.edu/) in San Luis Obispo. I earned my Ph.D. in Statistics from [Oklahoma State University](https://cas.okstate.edu/statistics/) in 2026, advised by [Dr. Pratyaydipta Rudra](https://pratyayr.github.io/). My dissertation, *Kernel Methods for Compositional Data*, developed kernel-based tests of association for compositional data, including data with zeros, and post-hoc procedures for identifying which components drive an association. I have applied these methods to metabolomic, microbiome, mass cytometry, single-cell and environmental data.
 
-Before my doctorate, I earned an M.S. in Statistics from [Miami University](https://miamioh.edu/cas/departments/statistics/) in Ohio and a B.Sc. in Applied Statistics with Computing, with First Class Honors, from [Karatina University](https://spas.karu.ac.ke/) in Kenya. I also worked in Kenya as a data specialist at the [ICT Authority](https://www.icta.go.ke/) and as an assistant county statistician for [Embu County Government](https://embu.go.ke/).
+Before my doctorate, I earned an M.S. in Statistics from [Miami University](https://miamioh.edu/cas/departments/statistics/) in Ohio and a B.Sc. in Applied Statistics with Computing, with First Class Honors, from [Karatina University](https://spas.karu.ac.ke/) in Kenya. I also worked in Kenya as a data specialist in the [Presidential Digital Talent Programme (PDTP)](https://digitalent.go.ke/) under the [ICT Authority](https://www.icta.go.ke/) and as an assistant county statistician for [Embu County Government](https://embu.go.ke/).
 
 I teach undergraduate statistics using real datasets and statistical software. I also review for *Statistics in Medicine* and the *American Journal of Theoretical and Applied Statistics*, and judge science fairs and student statistics competitions.
 
