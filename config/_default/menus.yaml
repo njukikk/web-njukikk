@@ -1,0 +1,31 @@
+# Navigation links. Each item is its own page: edit the matching folder in content/.
+# Links that start with http open in a new tab.
+
+main:
+  - name: Home
+    url: '/'
+    weight: 5
+  - name: Research
+    url: '/research/'
+    weight: 10
+  - name: Publications
+    url: '/publications/'
+    weight: 20
+  - name: Projects
+    url: '/projects/'
+    weight: 30
+  - name: Teaching
+    url: '/teaching/'
+    weight: 40
+  - name: Experience
+    url: '/experience/'
+    weight: 50
+  - name: Awards
+    url: '/awards/'
+    weight: 60
+  - name: Contact
+    url: '/contact/'
+    weight: 70
+  - name: CV
+    url: 'https://njukikk.netlify.app/uploads/cv.pdf'
+    weight: 100

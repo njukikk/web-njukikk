@@ -1,0 +1,29 @@
+# Theme metadata
+name = "my_theme"
+light = false
+
+# Dark navy, with links in gold. The three "parts" colours are in assets/scss/custom.scss.
+primary = "#ffc857"
+
+menu_primary = "#0d1526"
+menu_text = "#e8edf5"
+menu_text_active = "#ffc857"
+menu_title = "#ffffff"
+
+background = "#0d1526"
+home_section_odd = "#0d1526"
+home_section_even = "#0d1526"
+
+link = "#ffc857"
+link_hover = "#ffffff"
+
+[dark]
+  background = "#0d1526"
+  home_section_odd = "#0d1526"
+  home_section_even = "#0d1526"
+  menu_primary = "#0d1526"
+  menu_text = "#e8edf5"
+  menu_text_active = "#ffc857"
+  menu_title = "#ffffff"
+  link = "#ffc857"
+  link_hover = "#ffffff"
